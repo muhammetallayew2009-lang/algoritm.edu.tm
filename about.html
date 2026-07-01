@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritm | About Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="logo">ALGORITM.</a>
+    <div class="nav-links">
+        <a href="index.html" id="nav-home">Home</a>
+        <a href="about.html" id="nav-about" style="color: var(--primary); font-weight: 800;">About</a>
+        <a href="courses.html" id="nav-courses">Courses</a>
+        <a href="news.html" id="nav-admin">News</a>
+        <span class="lang-box">
+            <button onclick="changeLang('en')" class="nav-btn En" id="btn-en">EN</button>
+            <button onclick="changeLang('tm')" class="nav-btn Tm" id="btn-tm">TM</button>
+            <button onclick="changeLang('ru')" class="nav-btn Ru" id="btn-ru">RU</button>
+        </span>
+    </div>
+</nav>
+
+<section class="about-hero">
+    <h1 id="about-title">Our Mission</h1>
+    <p id="about-mission-text" style="max-width: 800px; margin: auto; font-size: 1.2rem; color: #64748b;">
+        Algoritm was founded to bridge the gap between traditional education and modern technology.
+    </p>
+</section>
+
+<section class="content-grid">
+    <div>
+        <h2 id="why-title">Why we built Algoritm</h2>
+        <p id="about-desc">Before this portal, tracking results was a manual process involving spreadsheets and paper. We automated the workflow.</p>
+    </div>
+    
+    <div class="stats-container">
+        <div class="stat-card">
+            <h2>500+</h2>
+            <p id="stat-students">Students</p>
+        </div>
+        <div class="stat-card">
+            <h2>100%</h2>
+            <p>Secure</p>
+        </div>
+        <div class="stat-card">
+            <h2>15/6</h2>
+            <p>Access</p>
+        </div>
+        <div class="stat-card">
+            <h2>2s</h2>
+            <p>Speed</p>
+        </div>
+    </div>
+</section>
+
+<section class="tech-stack">
+    <h2 id="tech-title">The Tech Behind Algoritm</h2>
+    <div class="tags">
+        <p class="tag" id="new">New courses</p>
+        <p class="tag" id="challenge">Challenges</p>
+        <p class="tag" id="interesting">Interesting Events</p>
+        <p class="tag" id="inspiriring">Inspiring Atmosphere</p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Algoritm Education Center.
+</footer>
+
+<script src="about.js"></script>
+</body>
+</html>

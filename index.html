@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritm | Home</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="logo">ALGORITM.</a>
+    <div class="nav-links">
+        <a href="index.html" id="nav-home">Home</a>
+        <a href="about.html" id="nav-about">About</a>
+        <a href="courses.html" id="nav-courses">Courses</a>
+        <a href="news.html" id="nav-admin">News</a>
+        <span class="lang-box">
+            <button onclick="changeLang('en')" class="nav-btn active En">EN</button>
+            <button onclick="changeLang('tm')" class="nav-btn Tm">TM</button>
+            <button onclick="changeLang('ru')" class="nav-btn Ru">RU</button>
+        </span>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+    <h1 id="hero-title">Master Your Future <br><span style="color:var(--primary)">With Algoritm</span></h1>
+    <p id="hero-desc">The most advanced education portal in Turkmenistan for tracking results, managing courses, and accelerating your learning.</p>
+    <a id="search-btn" href="#checker" class="btn">Check Your Results</a>
+    </div>  
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3 id="digital-grade-book">Digital Gradebook</h3>
+        <p id="A-first-way">A seamless way for students to stay informed about their performance in IELTS, Coding, Math and more.</p>
+    </div>
+    <div class="card">
+        <h3 id="course-management">Course Management</h3>
+        <p id="A-second-way">Stay updated with the latest sessions in <span style="font-weight: bold;color: #007bff;">Ashgabat</span> and beyond.</p>
+    </div>
+    <div class="card">
+        <h3 id="smart-analytics">Smart Analytics</h3>
+        <p id="A-third-way">Visualize your progress throughout the semester with us</p>
+    </div>
+</section>
+
+<section class="search-section" id="checker">
+    <h2 id="student-result">① Exam</h2>
+    <p id="enterii">Enter your registered ID to see your status.</p>
+    <div class="search-box">
+        <input class="iinput" type="text" id="phoneInput" placeholder="id ">
+        <button class="btn" onclick="findMyScore()" id="serch">Search</button>
+    </div>
+    <div id="resultDisplay"></div>
+    <label id="idddd" style="margin-top: 10px;"></label>
+</section>
+
+
+<footer class="algoritm-footer">
+    <div class="footer-wave"></div> <div class="footer-content">
+        <div class="footer-box brand-info">
+            <h2 class="footer-title">ALGORITM</h2>
+            <p id="help">Helping school students reach their full potential in IELTS, Coding, and Math.</p>
+            <div class="qr-code-area">
+                <div class="qr-placeholder">
+                    <span>QR CODE</span>
+                </div>
+                <p class="qr-text" id="footer-scan">Scan for Info <img src="qr-code-scan.svg" class="immm" alt=""></p>
+            </div>
+        </div>
+
+        <div class="footer-box social-box">
+            <h4 id="footer-social-title">Connect With Us</h4>
+            <div class="social-links">
+                <a id="insta" href="https://www.instagram.com/algoritm_okuw_merkez" target="_blank" class="s-link ig">
+                    <span class="icon"><img src="threads.svg" alt=""></span> Instagram
+                </a>
+                <a id="tt" href="https://www.tiktok.com/@algoritm.tm0" target="_blank" class="s-link tt">
+                    <span class="icon"><img src="tiktok.svg" alt=""></span> TikTok
+                </a>
+                <a id="tg" href="https://t.me/algoritm_okuw_merkezi" target="_blank" class="s-link tg">
+                    <span class="icon"><img src="send-fill.svg" alt=""></span> Telegram
+                </a>
+            </div>
+        </div>
+        
+        <form action="https://formspree.io/f/mojpaaqo" method="POST">
+            <label id="youem" class="your-email">Your Email:</label>
+            <input id="youemplace" class="first-input" type="email" name="email" placeholder="abcdEmail@gmail.com" required>
+            
+            <label id="messa" class="your-message">Your Message:</label>
+            <textarea class="second-input" placeholder="sms..." name="message" required></textarea>
+            
+            <button id="send" class="butto" type="submit">Send Message</button>
+        </form>
+
+         <div class="footer-box contact-box">
+            <h4 id="footer-contact-title" id="idid">Contact Us</h4>
+            <p class="contact-item"><img src="geo-alt-fill.svg" alt="">Astrowskiy, Ashgabat, Turkmenistan</p>
+            <p class="contact-item"><img src="telephone-inbound-fill.svg" alt="">+993 61 58-24-00</p>
+            <button class="support-btn" id="footer-btn" href="#first-input">✉</button>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Algoritm Educational Center. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
